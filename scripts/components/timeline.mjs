@@ -25,7 +25,7 @@ export function timelineSvg() {
     const sub = wrap(e.sub, 17);
     const sy = 84 + title.length * 17 + 4;
     nodes += `
-  <g class="in" style="animation-delay:${r2(0.15 + i * 0.06)}s">
+  <g>
     <text x="${x - 3}" y="40" font-size="11" class="mono" fill="${now ? C.accent : C.muted}">${esc(e.date)}</text>
     <rect x="${x - (now ? 4 : 3)}" y="${ay - (now ? 4 : 3)}" width="${now ? 8 : 6}" height="${now ? 8 : 6}" fill="${now ? C.accent : C.ink}"/>
     <path d="M${x + 0.5} ${ay + 7} V${ay + 13}" stroke="${C.rule2}"/>

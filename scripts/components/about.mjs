@@ -105,7 +105,7 @@ export function about() {
       <text x="${x0}" y="${y}" font-size="${size}" class="mono" fill="${C.accent}">$</text>
     </g>
     <text x="${r2(tx)}" y="${y}" font-size="${size}" class="mono" fill="${C.ink}" textLength="${r2(cmd.length * cw)}" lengthAdjust="spacingAndGlyphs" mask="url(#${id})">${esc(cmd)}</text>
-    <rect x="${r2(tx + 1)}" y="${y - 12}" width="8" height="16" fill="${C.accent}">
+    <rect x="${r2(tx + 1)}" y="${y - 12}" width="8" height="16" fill="${C.ink}">
       <animate attributeName="x" dur="${D}s" repeatCount="indefinite" calcMode="discrete" values="${cvals}" keyTimes="${ckeys}"/>
       ${vis(start - 0.35, cursorOff)}
     </rect>`;
@@ -122,11 +122,11 @@ export function about() {
 
   body += `
     <g>${vis(4.9, 5.7)}<text x="${x0}" y="${lineY(12)}" font-size="${size}" class="mono" fill="${C.muted}">Compilando Developer.csproj...</text></g>
-    <g>${vis(5.7)}<text y="${lineY(12)}" font-size="${size}" class="mono"><tspan x="${x0}" fill="${C.ok}">Build succeeded</tspan><tspan fill="${C.muted}"> in 1.4s</tspan></text></g>
+    <g>${vis(5.7)}<text y="${lineY(12)}" font-size="${size}" class="mono"><tspan x="${x0}" fill="${C.ok}">Compilación correcta</tspan><tspan fill="${C.muted}">, ejecutando Developer</tspan></text></g>
     <g>${vis(6.2)}<text y="${lineY(13)}" font-size="${size}" class="mono"><tspan x="${x0}" fill="${C.ink}">¡Hola! Gracias por pasar por mi perfil.</tspan></text></g>
     <g>${vis(6.6)}
       <text x="${x0}" y="${lineY(14)}" font-size="${size}" class="mono" fill="${C.accent}">$</text>
-      <rect x="${r2(x0 + 2 * cw + 1)}" y="${lineY(14) - 12}" width="8" height="16" fill="${C.accent}" class="blink"/>
+      <rect x="${r2(x0 + 2 * cw + 1)}" y="${lineY(14) - 12}" width="8" height="16" fill="${C.ink}" class="blink"/>
     </g>`;
 
   const css = `${BLINK_CSS}`;

@@ -19,10 +19,6 @@ export function stack() {
   const slots = [[0, 0], [0, 9]];
   for (let r = 1; r < 4; r++) for (let c = 0; c < cols; c++) slots.push([r, c]);
 
-  const css = `
-    .pop { animation: pop .28s ease-out backwards; transform-box: fill-box; transform-origin: center; }
-    @keyframes pop { from { opacity: 0; transform: scale(.94); } }
-  `;
 
   let body = '';
   elements.forEach((el, i) => {
@@ -34,7 +30,7 @@ export function stack() {
     const fs = name.length > 12 ? 9 : 10;
     const fit = name.length * fs * 0.52 > tw - 16 ? ` textLength="${tw - 16}" lengthAdjust="spacingAndGlyphs"` : '';
     body += `
-  <g class="pop" style="animation-delay:${r2(0.02 * i)}s">
+  <g>
     <rect x="${x + 0.5}" y="${y + 0.5}" width="${tw - 1}" height="${th - 1}" rx="2" fill="none" stroke="${core ? C.ink : C.rule2}"/>
     <text x="${x + 8}" y="${y + 17}" font-size="10.5" class="mono" fill="${C.faint}">${i + 1}</text>
     <text x="${x + tw - 8}" y="${y + 17}" text-anchor="end" font-size="10.5" class="mono" fill="${C.faint}">${CODES[el.fam]}</text>
@@ -56,15 +52,15 @@ export function stack() {
     })
     .join('\n    ');
   body += `
-  <g class="in">
+  <g>
     <text x="${hx}" y="${y0 + 26}" font-size="19" font-weight="600" letter-spacing="-0.3" fill="${C.ink}">Tabla periódica de mi stack</text>
     <text x="${hx + hw}" y="${y0 + 26}" text-anchor="end" font-size="12" fill="${C.muted}">${elements.length} elementos en ${fams.length} familias</text>
     <path d="M${hx} ${y0 + 37.5} H${hx + hw}" stroke="${C.rule}"/>
     ${legend}
   </g>
-  <g class="in" style="animation-delay:.7s">
+  <g>
     <rect x="${x0 + 0.5}" y="${H - 20.5}" width="15" height="15" rx="2" fill="none" stroke="${C.ink}"/>
-    <text x="${x0 + 24}" y="${H - 8}" font-size="11.5" fill="${C.muted}">uso diario</text>
+    <text x="${x0 + 24}" y="${H - 8}" font-size="11.5" fill="${C.muted}">herramientas que uso a diario</text>
     <text x="${W}" y="${H - 8}" text-anchor="end" font-size="11.5" fill="${C.muted}">número, familia, símbolo y nombre</text>
   </g>
   `;
@@ -76,7 +72,6 @@ export function stack() {
     desc: Object.entries(families)
       .map(([k, f]) => `${f.label}: ${elements.filter((e) => e.fam === k).map((e) => e.name).join(', ')}.`)
       .join(' '),
-    css,
     body,
   });
 }

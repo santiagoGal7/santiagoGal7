@@ -28,7 +28,7 @@ const NAV = {
   arquitectura: 'Arquitectura',
   proyectos: 'Proyectos',
   trayectoria: 'Trayectoria',
-  metricas: 'Métricas',
+  metricas: 'Actividad',
   contacto: 'Contacto',
 };
 
@@ -57,12 +57,12 @@ for (const theme of Object.keys(THEMES)) {
   write('projects/helpdesk.svg', featuredCard());
   for (const { slug, svg } of projectCards()) write(`projects/${slug}.svg`, svg);
 
-  for (const s of sections) write(`headers/${s.n}-${s.id}.svg`, sectionHeader(s));
+  for (const s of sections) write(`headers/${s.id}.svg`, sectionHeader(s));
 
   // Botones y navegación ocupan el ancho completo: el README les da anchos en % sin espacios entre enlaces.
-  write('buttons/github.svg', button({ label: 'GitHub', value: `@${profile.user}`, w: 290, gap: 12 }));
-  write('buttons/repos.svg', button({ label: 'Repositorios', value: 'Ver todos', w: 290, gap: 12 }));
-  write('buttons/email.svg', button({ label: 'Email', value: profile.email, w: 278 }));
+  write('buttons/github.svg', button({ value: `github.com/${profile.user}`, w: 290, gap: 12 }));
+  write('buttons/repos.svg', button({ value: 'Ver todos los repositorios', w: 290, gap: 12 }));
+  write('buttons/email.svg', button({ value: profile.email, title: `Correo: ${profile.email}`, w: 278 }));
 
   const natural = sections.map((s) => Math.round(NAV[s.id].length * 7.3 + 34));
   const extra = (NAV_W - natural.reduce((a, b) => a + b, 0)) / sections.length;

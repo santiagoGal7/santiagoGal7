@@ -1,4 +1,4 @@
-// Métricas en vivo generadas desde la API GraphQL de GitHub.
+// Métricas diarias generadas desde la API GraphQL de GitHub.
 // Las ejecuta un workflow a diario y publica los SVG en la rama `metrics`.
 // Uso local: GITHUB_TOKEN=$(gh auth token) node scripts/generate-metrics.mjs
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -208,7 +208,7 @@ function overview() {
     const x = i ? r2(x0 + 14) : 0;
     if (i) cols += `<path d="M${x0 + 0.5} 46 V134" stroke="${C.rule}"/>`;
     cols += `
-  <g class="in" style="animation-delay:${r2(i * 0.05)}s">
+  <g>
     <text x="${x}" y="60" font-size="12" fill="${C.muted}">${esc(label)}</text>
     <text x="${x}" y="128" font-size="11" fill="${C.faint}">${esc(sub)}</text>
   </g>
@@ -216,7 +216,7 @@ function overview() {
   });
 
   const body = `
-  ${head({ w: W, title: 'Actividad en GitHub', right: `@${LOGIN}, datos en vivo` })}
+  ${head({ w: W, title: 'Resumen de la cuenta', right: `@${LOGIN}, datos de la API de GitHub` })}
   ${cols}
   <path d="M0 148.5 H${W}" stroke="${C.rule}"/>
   <text x="0" y="172" font-size="12" fill="${C.muted}">Fuente: API GraphQL de GitHub. Se regenera cada día; última vez el ${esc(updated)}.</text>
@@ -280,7 +280,7 @@ function languages() {
     const hatch = fills[i].startsWith('url');
     const nameEnd = 18 + r.name.length * 7.4 + 8;
     list += `
-  <g class="in" style="animation-delay:${r2(0.2 + i * 0.04)}s">
+  <g>
     <rect x="0.5" y="${y - 8.5}" width="8" height="8" fill="${fills[i]}"${hatch ? ` stroke="${C.rule2}"` : ''}/>
     <text x="18" y="${y}" font-size="13" fill="${C.ink}">${esc(r.name)}</text>
     <path d="M${r2(nameEnd)} ${y - 3.5} H${W - 132}" stroke="${C.rule2}" stroke-dasharray="1 3"/>
@@ -338,7 +338,7 @@ function rhythm() {
     }
     const weight = isBest ? ' font-weight="600"' : '';
     bars += `
-  <text x="${cxm}" y="${r2(base - h - 8)}" text-anchor="middle" font-size="11" class="mono in" fill="${isBest ? C.ink : C.muted}"${weight} style="animation-delay:${r2(0.4 + k * 0.04)}s">${fmt(v)}</text>
+  <text x="${cxm}" y="${r2(base - h - 8)}" text-anchor="middle" font-size="11" class="mono" fill="${isBest ? C.ink : C.muted}"${weight}>${fmt(v)}</text>
   <text x="${cxm}" y="${base + 20}" text-anchor="middle" font-size="11.5" fill="${isBest ? C.ink : C.muted}"${weight}>${DIAS_CORTOS[d]}</text>`;
   });
 
@@ -416,7 +416,7 @@ function activity() {
   const label = `${fmt(max)} contribuciones, semana del ${shortDate(weekly[pi].start)}`;
   const flip = px > W - 300;
   const note = `
-  <g class="in" style="animation-delay:1.1s">
+  <g>
     <path d="M${r2(px + 0.5)} ${r2(py - 7)} V44" stroke="${C.muted}"/>
     <path d="M${px} 44.5 H${r2(flip ? px - 10 : px + 10)}" stroke="${C.muted}"/>
     <text x="${r2(flip ? px - 16 : px + 16)}" y="48" text-anchor="${flip ? 'end' : 'start'}" font-size="11" class="mono" fill="${C.ink}">${esc(label)}</text>

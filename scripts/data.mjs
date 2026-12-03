@@ -6,7 +6,7 @@ export const profile = {
   role: 'Backend Developer',
   location: 'Colombia',
   email: 'santiagogal7i@gmail.com',
-  tagline: 'Construyo APIs y backends que resuelven problemas reales.',
+  tagline: 'Construyo APIs y backends, desde el modelo de datos hasta el despliegue.',
 };
 
 // Familias de la "tabla periódica" del stack.
@@ -19,7 +19,7 @@ export const families = {
   devops: { label: 'DevOps y herramientas' },
 };
 
-// core: herramientas de uso diario (se marcan con borde de acento).
+// core: herramientas de uso diario (se marcan con borde de tinta).
 // Fila 1 solo usa las columnas 1 y 10; el hueco central es la cabecera.
 export const elements = [
   // fila 1
@@ -116,7 +116,7 @@ export const projects = [
     text: 'Bot de Telegram para citas, tareas, hábitos y reportes. Orquestado con n8n y con Google Sheets como base de datos. Con Kevin Pico.',
     tags: ['n8n', 'Telegram', 'Google Sheets'],
     langs: [['JSON', 100]],
-    langNote: 'workflow n8n',
+    langNote: 'JSON con el flujo de n8n',
   },
   {
     slug: 'hotel',
@@ -130,23 +130,24 @@ export const projects = [
 ];
 
 export const timeline = [
-  { date: '2025-05', title: 'Hola, GitHub', sub: 'Abro mi cuenta' },
+  { date: '2025-05', title: 'Cuenta en GitHub', sub: 'Subo los primeros repositorios' },
   { date: '2025-07', title: 'Gestor de Contenido', sub: 'Python en consola' },
   { date: '2025-09', title: 'LuxTime', sub: 'Tienda de relojes' },
   { date: '2025-10', title: 'Hotel y Compañías', sub: 'JS y Web Components' },
   { date: '2026-01', title: 'AgendaBot', sub: 'n8n y Telegram' },
   { date: '2026-06', title: 'AutoTaller y CV IA', sub: '.NET 10 y Gemini' },
   { date: '2026-08', title: 'HelpDesk', sub: 'Clean Architecture' },
-  { date: '2026-11', title: 'Kodetto', sub: 'Liderando backend', now: true },
+  { date: '2026-11', title: 'Kodetto', sub: 'Lidero el backend', now: true },
 ];
 
+// `n` fija el orden y el lápiz de cada sección; no se imprime en ningún SVG.
 export const sections = [
-  { id: 'sobre-mi', n: '01', title: 'Sobre mí', tag: 'record de C#' },
-  { id: 'ahora', n: '02', title: 'Ahora mismo', tag: 'en curso' },
-  { id: 'stack', n: '03', title: 'Stack', tag: 'de C# a Netlify' },
-  { id: 'arquitectura', n: '04', title: 'Cómo construyo un backend', tag: 'Clean Architecture en 4 capas' },
-  { id: 'proyectos', n: '05', title: 'Proyectos destacados', tag: '5 repositorios' },
-  { id: 'trayectoria', n: '06', title: 'Trayectoria', tag: '2025 – 2026' },
-  { id: 'metricas', n: '07', title: 'Métricas en vivo', tag: 'se actualiza cada día' },
-  { id: 'contacto', n: '08', title: 'Contacto', tag: 'Colombia' },
+  { id: 'sobre-mi', n: '01', title: 'Un poco sobre mí' },
+  { id: 'ahora', n: '02', title: 'En qué trabajo ahora' },
+  { id: 'stack', n: '03', title: 'Stack' },
+  { id: 'arquitectura', n: '04', title: 'Cómo construyo un backend' },
+  { id: 'proyectos', n: '05', title: 'Proyectos que he construido' },
+  { id: 'trayectoria', n: '06', title: 'Trayectoria' },
+  { id: 'metricas', n: '07', title: 'Mi actividad en GitHub' },
+  { id: 'contacto', n: '08', title: 'Contacto' },
 ];

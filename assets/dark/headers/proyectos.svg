@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="56" viewBox="0 0 900 56" role="img" aria-labelledby="t d">
+  <title id="t">Proyectos que he construido</title>
+  <desc id="d">Proyectos que he construido</desc>
+  <style>
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .draw { stroke-dasharray: 1; animation: draw 1.1s cubic-bezier(.16,1,.3,1) backwards; }
+  @keyframes draw { from { stroke-dashoffset: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+  <defs>
+  <pattern id="p-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0 V6" stroke="#4A525C" stroke-width="1"/>
+  </pattern>
+  <pattern id="p-hatch-a" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0 V5" stroke="#F2762E" stroke-width="1.2"/>
+  </pattern>
+  <pattern id="p-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+    <path d="M12 0 H0 V12" fill="none" stroke="#30363D" stroke-width="0.6"/>
+  </pattern>
+</defs>
+
+  <defs>
+    <clipPath id="cut-proyectos">
+      <rect x="418.14" y="21.5" width="481.86" height="16">
+        <animate attributeName="width" values="0;481.86" keyTimes="0;1" dur="1.2s" begin=".15s" calcMode="spline" keySplines=".16 1 .3 1" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="0" y="38" font-size="26" font-weight="600" letter-spacing="-0.4" fill="#E6EDF3">Proyectos que he construido</text>
+  <g clip-path="url(#cut-proyectos)">
+    <path d="M418.14 29.5 H886" stroke="#F2762E" stroke-width="1.5" stroke-dasharray="22 5 3 5"/>
+    <rect x="892" y="25.5" width="8" height="8" fill="#F2762E"/>
+  </g>
+  
+</svg>

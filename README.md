@@ -7,24 +7,24 @@
 -->
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg" /><img src="./assets/light/hero.svg" width="100%" alt="Santiago Gallo, backend developer en Colombia. Construyo APIs y backends que resuelven problemas reales con .NET, C#, Python, PostgreSQL, n8n e IA." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg" /><img src="./assets/light/hero.svg" width="100%" alt="Santiago Gallo, backend developer en Colombia. Construyo APIs y backends, desde el modelo de datos hasta el despliegue, con .NET, C#, Python, PostgreSQL, n8n e IA." /></picture>
 </p>
 
 <p>
-<a href="https://github.com/santiagoGal7"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/buttons/github.svg" /><img src="./assets/light/buttons/github.svg" width="33.79%" alt="GitHub: @santiagoGal7" /></picture></a><a href="https://github.com/santiagoGal7?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/buttons/repos.svg" /><img src="./assets/light/buttons/repos.svg" width="33.79%" alt="Ver todos mis repositorios" /></picture></a><a href="mailto:santiagogal7i@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/buttons/email.svg" /><img src="./assets/light/buttons/email.svg" width="32.40%" alt="Email: santiagogal7i@gmail.com" /></picture></a>
+<a href="https://github.com/santiagoGal7"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/buttons/github.svg" /><img src="./assets/light/buttons/github.svg" width="33.79%" alt="github.com/santiagoGal7" /></picture></a><a href="https://github.com/santiagoGal7?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/buttons/repos.svg" /><img src="./assets/light/buttons/repos.svg" width="33.79%" alt="Ver todos mis repositorios" /></picture></a><a href="mailto:santiagogal7i@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/buttons/email.svg" /><img src="./assets/light/buttons/email.svg" width="32.40%" alt="Correo: santiagogal7i@gmail.com" /></picture></a>
 </p>
 <!-- TODO: LinkedIn URL -->
 <!-- TODO: URL del portafolio cuando esté público -->
 
 <p>
-<a href="#sobre-mi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/sobre-mi.svg" /><img src="./assets/light/nav/sobre-mi.svg" width="12.23%" alt="Sobre mí" /></picture></a><a href="#ahora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/ahora.svg" /><img src="./assets/light/nav/ahora.svg" width="9.79%" alt="Ahora" /></picture></a><a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/stack.svg" /><img src="./assets/light/nav/stack.svg" width="9.79%" alt="Stack" /></picture></a><a href="#arquitectura"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/arquitectura.svg" /><img src="./assets/light/nav/arquitectura.svg" width="15.73%" alt="Arquitectura" /></picture></a><a href="#proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/proyectos.svg" /><img src="./assets/light/nav/proyectos.svg" width="13.17%" alt="Proyectos" /></picture></a><a href="#trayectoria"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/trayectoria.svg" /><img src="./assets/light/nav/trayectoria.svg" width="14.80%" alt="Trayectoria" /></picture></a><a href="#metricas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/metricas.svg" /><img src="./assets/light/nav/metricas.svg" width="12.23%" alt="Métricas" /></picture></a><a href="#contacto"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/contacto.svg" /><img src="./assets/light/nav/contacto.svg" width="12.23%" alt="Contacto" /></picture></a>
+<a href="#sobre-mi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/sobre-mi.svg" /><img src="./assets/light/nav/sobre-mi.svg" width="12.12%" alt="Sobre mí" /></picture></a><a href="#ahora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/ahora.svg" /><img src="./assets/light/nav/ahora.svg" width="9.67%" alt="Ahora" /></picture></a><a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/stack.svg" /><img src="./assets/light/nav/stack.svg" width="9.67%" alt="Stack" /></picture></a><a href="#arquitectura"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/arquitectura.svg" /><img src="./assets/light/nav/arquitectura.svg" width="15.61%" alt="Arquitectura" /></picture></a><a href="#proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/proyectos.svg" /><img src="./assets/light/nav/proyectos.svg" width="13.05%" alt="Proyectos" /></picture></a><a href="#trayectoria"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/trayectoria.svg" /><img src="./assets/light/nav/trayectoria.svg" width="14.68%" alt="Trayectoria" /></picture></a><a href="#metricas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/metricas.svg" /><img src="./assets/light/nav/metricas.svg" width="13.05%" alt="Actividad" /></picture></a><a href="#contacto"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/nav/contacto.svg" /><img src="./assets/light/nav/contacto.svg" width="12.12%" alt="Contacto" /></picture></a>
 </p>
 
 <br>
 
 <a name="sobre-mi"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/01-sobre-mi.svg" /><img src="./assets/light/headers/01-sobre-mi.svg" width="100%" alt="Sección 01: Sobre mí" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/sobre-mi.svg" /><img src="./assets/light/headers/sobre-mi.svg" width="100%" alt="Un poco sobre mí" /></picture>
 </p>
 
 <p align="center">
@@ -33,16 +33,16 @@
 
 <a name="ahora"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/02-ahora.svg" /><img src="./assets/light/headers/02-ahora.svg" width="100%" alt="Sección 02: Ahora mismo" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/ahora.svg" /><img src="./assets/light/headers/ahora.svg" width="100%" alt="En qué trabajo ahora" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/now.svg" /><img src="./assets/light/now.svg" width="100%" alt="Ahora mismo: lidero el backend de Kodetto y experimento con automatización y agentes de IA en n8n." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/now.svg" /><img src="./assets/light/now.svg" width="100%" alt="En qué trabajo ahora: lidero el backend de Kodetto y experimento con automatización y agentes de IA en n8n." /></picture>
 </p>
 
 <a name="stack"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/03-stack.svg" /><img src="./assets/light/headers/03-stack.svg" width="100%" alt="Sección 03: Stack" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/stack.svg" /><img src="./assets/light/headers/stack.svg" width="100%" alt="Stack" /></picture>
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@
 
 <a name="arquitectura"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/04-arquitectura.svg" /><img src="./assets/light/headers/04-arquitectura.svg" width="100%" alt="Sección 04: Cómo construyo un backend" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/arquitectura.svg" /><img src="./assets/light/headers/arquitectura.svg" width="100%" alt="Cómo construyo un backend" /></picture>
 </p>
 
 <p align="center">
@@ -60,11 +60,11 @@
 
 <a name="proyectos"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/05-proyectos.svg" /><img src="./assets/light/headers/05-proyectos.svg" width="100%" alt="Sección 05: Proyectos destacados" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/proyectos.svg" /><img src="./assets/light/headers/proyectos.svg" width="100%" alt="Proyectos que he construido" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/santiagoGal7/help-desk-back"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/helpdesk.svg" /><img src="./assets/light/projects/helpdesk.svg" width="100%" alt="HelpDesk Backend, proyecto destacado: API REST para mesa de ayuda con tickets, usuarios, roles, asignaciones, alertas y reportes. JWT con refresh tokens. .NET 10, ASP.NET Core, EF Core, PostgreSQL, MediatR, FluentValidation y xUnit." /></picture></a>
+  <a href="https://github.com/santiagoGal7/help-desk-back"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/helpdesk.svg" /><img src="./assets/light/projects/helpdesk.svg" width="100%" alt="HelpDesk Backend: API REST para mesa de ayuda con tickets, usuarios, roles, asignaciones, alertas y reportes. JWT con refresh tokens. .NET 10, ASP.NET Core, EF Core, PostgreSQL, MediatR, FluentValidation y xUnit." /></picture></a>
 </p>
 
 <p>
@@ -75,21 +75,21 @@
 </p>
 
 <p>
-  <sub>Demos en vivo: <a href="https://dashing-lamington-b8a2d6.netlify.app/">Hotel El Rincón del Carmen</a> y <a href="https://luxtime-sg.netlify.app/">LuxTime</a>.</sub>
+  <sub>Hay demos publicadas de <a href="https://dashing-lamington-b8a2d6.netlify.app/">Hotel El Rincón del Carmen</a> y de <a href="https://luxtime-sg.netlify.app/">LuxTime</a>.</sub>
 </p>
 
 <a name="trayectoria"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/06-trayectoria.svg" /><img src="./assets/light/headers/06-trayectoria.svg" width="100%" alt="Sección 06: Trayectoria" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/trayectoria.svg" /><img src="./assets/light/headers/trayectoria.svg" width="100%" alt="Trayectoria" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/timeline.svg" /><img src="./assets/light/timeline.svg" width="100%" alt="Trayectoria: mayo 2025 abro GitHub; julio 2025 Gestor de Contenido; septiembre 2025 LuxTime; octubre 2025 Hotel y Gestor de Compañías; enero 2026 AgendaBot; junio 2026 AutoTaller y evaluador de CV con IA; agosto 2026 HelpDesk; noviembre 2026 liderando el backend de Kodetto." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/timeline.svg" /><img src="./assets/light/timeline.svg" width="100%" alt="Trayectoria: mayo 2025 abro mi cuenta en GitHub; julio 2025 Gestor de Contenido; septiembre 2025 LuxTime; octubre 2025 Hotel y Gestor de Compañías; enero 2026 AgendaBot; junio 2026 AutoTaller y evaluador de CV con IA; agosto 2026 HelpDesk; noviembre 2026 lidero el backend de Kodetto." /></picture>
 </p>
 
 <a name="metricas"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/07-metricas.svg" /><img src="./assets/light/headers/07-metricas.svg" width="100%" alt="Sección 07: Métricas en vivo" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/metricas.svg" /><img src="./assets/light/headers/metricas.svg" width="100%" alt="Mi actividad en GitHub" /></picture>
 </p>
 
 <p align="center">
@@ -116,7 +116,7 @@
 
 <a name="contacto"></a>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/08-contacto.svg" /><img src="./assets/light/headers/08-contacto.svg" width="100%" alt="Sección 08: Contacto" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headers/contacto.svg" /><img src="./assets/light/headers/contacto.svg" width="100%" alt="Contacto" /></picture>
 </p>
 
 <p align="center">
@@ -130,7 +130,7 @@
 
 Otros repos públicos:
 
-- [LuxTime](https://github.com/santiagoGal7/LuxTimeProject): tienda de relojes con Next.js 15, React Three Fiber y GSAP. [Demo en vivo](https://luxtime-sg.netlify.app/).
+- [LuxTime](https://github.com/santiagoGal7/LuxTimeProject): tienda de relojes con Next.js 15, React Three Fiber y GSAP. [Ver la demo publicada](https://luxtime-sg.netlify.app/).
 - [Gestor de Compañías](https://github.com/santiagoGal7/Gestor_de_Companias): CRUD de compañías, sucursales y ubicaciones con Web Components, Bootstrap y json-server.
 - [Gestor de Contenido](https://github.com/santiagoGal7/Gestor_Contenido): app de consola en Python para una colección personal (libros, películas y música) con persistencia en JSON.
 - [n8n-json](https://github.com/santiagoGal7/n8n-json): flujo de n8n para un agente de inventario y compras.
@@ -144,5 +144,5 @@ En el día a día también me apoyo en Cursor y en modelos como ChatGPT, Claude 
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer.svg" /><img src="./assets/light/footer.svg" width="100%" alt="Gracias por pasar. Métricas actualizadas a diario con GitHub Actions." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer.svg" /><img src="./assets/light/footer.svg" width="100%" alt="SVG generados con Node desde este repositorio. Métricas actualizadas a diario con GitHub Actions." /></picture>
 </p>

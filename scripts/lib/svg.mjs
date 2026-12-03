@@ -2,20 +2,20 @@
 // Los SVG se cargan dentro de <img> en GitHub: nada de JS ni fuentes externas.
 // Las animaciones usan CSS (@keyframes) y SMIL, que sí funcionan en ese contexto.
 //
-// Dirección "Plano": tinta sobre papel y un color de señal (naranja), como un juego de
-// planos técnicos. Azul, ocre y verde son lápices de corrección: solo en marcadores,
+// Dirección "Plano": tinta sobre fondo neutro (los grises de GitHub, sin tono crema) y un
+// color de señal (naranja), como un juego de planos técnicos. Azul, ocre y verde son lápices de corrección: solo en marcadores,
 // paquetes animados y resaltado de sintaxis, nunca en fondos ni bloques grandes. Cada asset se genera dos veces (tema oscuro y claro) y el README
 // elige con <picture>, así que el fondo es transparente y se integra con GitHub.
 
 export const THEMES = {
   dark: {
-    paper: '#15140F',
-    paper2: '#1D1B16',
-    ink: '#ECE6D9',
-    muted: '#A8A193',
-    faint: '#8C8577',
-    rule: '#3A372F',
-    rule2: '#55503F',
+    paper: '#0D1117',
+    paper2: '#161B22',
+    ink: '#E6EDF3',
+    muted: '#9DA7B3',
+    faint: '#7D8590',
+    rule: '#30363D',
+    rule2: '#4A525C',
     accent: '#F2762E',
     accentInk: '#1A0D04',
     blue: '#7FA6D6',
@@ -24,13 +24,13 @@ export const THEMES = {
     err: '#E8664F',
   },
   light: {
-    paper: '#F7F4EC',
-    paper2: '#EFEAE0',
-    ink: '#1E1C18',
-    muted: '#5F5A50',
-    faint: '#7A7365',
-    rule: '#DDD7CA',
-    rule2: '#B9B1A0',
+    paper: '#FFFFFF',
+    paper2: '#F6F8FA',
+    ink: '#1F2328',
+    muted: '#59636E',
+    faint: '#6E7781',
+    rule: '#D1D9E0',
+    rule2: '#AFB8C1',
     accent: '#C2410C',
     accentInk: '#FFFFFF',
     blue: '#2D5C99',
@@ -72,15 +72,13 @@ export const esc = (s) =>
 export const r2 = (n) => Math.round(n * 100) / 100;
 
 // .draw: el trazo se dibuja una vez (requiere pathLength="1").
-// .in: aparece una vez con un desplazamiento corto.
+// Nada entra con fundido: texto y piezas están quietos desde el primer cuadro.
 // El estado final vive en los atributos: sin animación se ve todo completo.
 const baseCss = () => `
   text { font-family: ${FONT.sans}; }
   .mono { font-family: ${FONT.mono}; }
   .draw { stroke-dasharray: 1; animation: draw 1.1s ${EASE} backwards; }
   @keyframes draw { from { stroke-dashoffset: 1; } }
-  .in { animation: in .7s ${EASE} backwards; }
-  @keyframes in { from { opacity: 0; transform: translateY(6px); } }
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; }
   }
@@ -212,7 +210,7 @@ export function typewriter({
   typeStep = 0.07,
   deleteStep = 0.025,
   hold = 1.8,
-  cursorColor = C.accent,
+  cursorColor = C.ink,
 }) {
   const cw = size * MONO_RATIO;
   const slot = cycle / phrases.length;

@@ -8,7 +8,7 @@ export function architecture() {
   const H = 404;
 
   const node = ({ x, y, w, h, title, sub }, i) => `
-  <g class="in" style="animation-delay:${r2(0.1 + i * 0.05)}s">
+  <g>
     <rect x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" rx="2" fill="none" stroke="${C.rule2}"/>
     <text x="${x + 14}" y="${y + 23}" font-size="13.5" font-weight="600" fill="${C.ink}">${esc(title)}</text>
     <text x="${x + 14}" y="${y + 40}" font-size="11.5" fill="${C.muted}">${esc(sub)}</text>
@@ -37,7 +37,7 @@ export function architecture() {
     ['Infrastructure', 'EF Core, repositorios, servicios'],
   ];
   let api = `
-  <g class="in" style="animation-delay:.05s">
+  <g>
     <rect x="${ax + 0.5}" y="${ay + 0.5}" width="${aw - 1}" height="${ah - 1}" rx="2" fill="none" stroke="${C.rule2}"/>
     <text x="${ax + 16}" y="${ay + 29}" font-size="14" font-weight="600" fill="${C.ink}">API en ASP.NET Core</text>
     <text x="${ax + aw - 16}" y="${ay + 29}" text-anchor="end" font-size="11.5" fill="${C.muted}">.NET 10 con JWT</text>
@@ -46,12 +46,10 @@ export function architecture() {
     const y = ay + 48 + i * 56;
     const core = name === 'Domain';
     api += `
-  <g class="in" style="animation-delay:${r2(0.2 + i * 0.07)}s">
+  <g>
     <rect x="${lx + 0.5}" y="${y + 0.5}" width="${lw - 1}" height="45" rx="2" fill="none" stroke="${core ? C.ink : C.rule2}"/>
-    ${core ? `<rect x="${lx + 1}" y="${y + 1}" width="10" height="44" fill="url(#p-hatch)"/><path d="M${lx + 11.5} ${y + 1} V${y + 45}" stroke="${C.ink}"/>` : ''}
-    <text x="${lx + 24}" y="${y + 20}" font-size="13" font-weight="600" fill="${C.ink}">${name}</text>
-    <text x="${lx + 24}" y="${y + 36}" font-size="11.5" fill="${C.muted}">${esc(sub)}</text>
-    <text x="${lx + lw - 12}" y="${y + 27}" text-anchor="end" font-size="11" class="mono" fill="${C.faint}">0${i + 1}</text>
+    <text x="${lx + 16}" y="${y + 20}" font-size="13" font-weight="600" fill="${C.ink}">${name}</text>
+    <text x="${lx + 16}" y="${y + 36}" font-size="11.5" fill="${C.muted}">${esc(sub)}</text>
   </g>`;
   });
 
@@ -60,7 +58,7 @@ export function architecture() {
   const dbw = 150;
   const dcx = dbx + dbw / 2;
   const db = `
-  <g class="in" style="animation-delay:.3s">
+  <g>
     <ellipse cx="${dcx}" cy="70" rx="${dbw / 2}" ry="12" fill="none" stroke="${C.ink}"/>
     <path d="M${dbx} 70 V152 A${dbw / 2} 12 0 0 0 ${dbx + dbw} 152 V70" fill="none" stroke="${C.ink}"/>
     <text x="${dcx}" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="${C.ink}">PostgreSQL</text>
@@ -127,7 +125,7 @@ export function architecture() {
   const steps = ['request', 'validación', 'caso de uso', 'dominio', 'persistencia'];
   const flow = steps.map((s) => `<tspan fill="${C.muted}">${s}</tspan>`).join(`<tspan fill="${C.faint}"> → </tspan>`);
   const foot = `
-  <g class="in" style="animation-delay:.6s">
+  <g>
     <text x="0" y="364" font-size="12">${flow}</text>
     <path d="M0 387.5 H22" stroke="${C.rule2}"/>
     <text x="30" y="391" font-size="11.5" fill="${C.muted}">síncrono</text>
